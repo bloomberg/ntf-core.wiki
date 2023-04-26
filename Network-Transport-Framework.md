@@ -1,6 +1,4 @@
-## Network Transport Framework: Core Libraries
-
-### Roadmap
+# Roadmap
 
 The following outline describes the future direction of the project and general things to-do.
 
